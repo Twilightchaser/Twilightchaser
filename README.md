@@ -1,16 +1,34 @@
-## Hi there 👋
+# Twilightchaser
 
-<!--
-**Twilightchaser/Twilightchaser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical engineering × software · building small tools for everyday workflows.
 
-Here are some ideas to get you started:
+## Selected desktop projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [AI Usage Bar](https://github.com/Twilightchaser/ai-usage-bar)
+
+A compact Gemini + GPT quota monitor with 5h / 7d usage, reset countdowns, a four-edge dock, and a living aurora background.
+
+[![AI Usage Bar](https://raw.githubusercontent.com/Twilightchaser/ai-usage-bar/main/preview.png)](https://github.com/Twilightchaser/ai-usage-bar)
+
+[Source](https://github.com/Twilightchaser/ai-usage-bar) · [Download](https://github.com/Twilightchaser/ai-usage-bar/releases)
+
+</td>
+<td width="50%" valign="top">
+
+### [ChatGPT Smooth](https://github.com/Twilightchaser/chatgpt-smooth)
+
+A lightweight Windows launcher with a smooth, procedural startup animation and a crisp foreground.
+
+[![ChatGPT Smooth](https://raw.githubusercontent.com/Twilightchaser/chatgpt-smooth/main/preview.png)](https://github.com/Twilightchaser/chatgpt-smooth)
+
+[Source](https://github.com/Twilightchaser/chatgpt-smooth) · [Download](https://github.com/Twilightchaser/chatgpt-smooth/releases)
+
+</td>
+</tr>
+</table>
+
+Both projects are unofficial desktop utilities, designed and developed with AI assistance.
