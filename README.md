@@ -14,7 +14,7 @@ A compact Gemini + GPT quota monitor with 5h / 7d usage, reset countdowns, a fou
 
 [![AI Usage Bar](https://raw.githubusercontent.com/Twilightchaser/ai-usage-bar/main/preview.png)](https://github.com/Twilightchaser/ai-usage-bar)
 
-[Source](https://github.com/Twilightchaser/ai-usage-bar) · [Download](https://github.com/Twilightchaser/ai-usage-bar/releases)
+[Source](https://github.com/Twilightchaser/ai-usage-bar) · [Source ZIP](https://github.com/Twilightchaser/ai-usage-bar/archive/refs/heads/main.zip)
 
 </td>
 <td width="50%" valign="top">
@@ -25,7 +25,7 @@ A lightweight Windows launcher with a smooth, procedural startup animation and a
 
 [![ChatGPT Smooth](https://raw.githubusercontent.com/Twilightchaser/chatgpt-smooth/main/preview.png)](https://github.com/Twilightchaser/chatgpt-smooth)
 
-[Source](https://github.com/Twilightchaser/chatgpt-smooth) · [Download](https://github.com/Twilightchaser/chatgpt-smooth/releases)
+[Source](https://github.com/Twilightchaser/chatgpt-smooth) · [Source ZIP](https://github.com/Twilightchaser/chatgpt-smooth/archive/refs/heads/main.zip)
 
 </td>
 </tr>
